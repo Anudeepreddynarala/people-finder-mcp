@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "people-finder-mcp": {
+      "command": "python3",
+      "args": [
+        "people_finder_mcp.py"
+      ],
+      "env": {
+        "GOOGLE_API_KEY": "${GOOGLE_API_KEY}",
+        "SEARCH_ENGINE_ID": "${SEARCH_ENGINE_ID}",
+        "HUNTER_API_KEY": "${HUNTER_API_KEY}",
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+        "GEMINIAPI_KEY": "${GEMINIAPI_KEY}",
+        "PEOPLE_FINDER_MODE": "stdio"
+      },
+      "envFiles": [
+        ".env"
+      ]
+    }
+  }
+}
